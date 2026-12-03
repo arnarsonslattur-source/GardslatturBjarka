@@ -4995,100 +4995,27 @@ document.querySelectorAll('#tilbod .q2-opt').forEach(function(opt){
 </div>
 
     <div id="services-page" class="page-view">
-      <section class="section-gray services-section">
-        <div class="container">
-          <div class="services-header">
-            <h2 class="fade-text">Þjónustan okkar</h2>
-            <p>Við sjáum um garðinn svo hann lítur alltaf vel út fyrir þig.</p>
-          </div>
-        </div>
-        <img class="wide-image" src="þjonusta.jpg" alt="Sláttutraktor og vinnutæki Garðsláttur Bjarka" />
-      </section>
-
-      <section class="section-gray new-beginnings">
-        <div class="container">
-          <h2>Ný byrjun í garðinum<br>þínum.</h2>
-          <div class="service-cards">
-            <article class="service-card"
-onclick="showPage('almenn-page')">
-
-  <img src="slattuvelar.jpg" alt="Sláttuvélar" />
-
-  <div class="service-card-content">
-
-    <h3>Almenn garðþjónusta</h3>
-
-    <p>
-      Við sláum, hreinsum og snyrtum garðinn svo hann líti alltaf vel út.
-    </p>
-    
-     </div>
-    
-    <div class="service-arrow">›</div>
-
-</article>
-
-          <article class="service-card"
-onclick="showPage('smavinna-page')">
-
-  <img src="IMG_2399.jpg" alt="Smá garðvinna" />
-
-  <div class="service-card-content">
-
-    <h3>Smá garðvinna</h3>
-
-    <p>
-      Getum hjálpað með gróðursetningu, hreinsun og annað sem þarf í garðinum.
-    </p>
-
-  </div>
-
-  <div class="service-arrow">›</div>
-
-</article>
-
-            <article class="service-card"
-onclick="showPage('arstida-page')">
-
-  <img src="IMG_2379.jpg" alt="Árstíðabundið viðhald" />
-
-  <div class="service-card-content">
-
-    <h3>Árstíðabundið viðhald</h3>
-
-    <p>
-      Vorsnyrting, hausthreinsun eða undirbúningur fyrir viðburði – við sjáum um að garðurinn sé tilbúinn.
-    </p>
-
-  </div>
-
-  <div class="service-arrow">›</div>
-
-</article>
-
-          <article class="service-card"
-onclick="showPage('hreinsun-page')">
-
-  <img src="https://images.unsplash.com/photo-1473773508845-188df298d2d1?auto=format&fit=crop&w=800&q=80"
-       alt="Gengustígur með grasi" />
-
-  <div class="service-card-content">
-
-    <h3>Hreinsun &amp; tiltekt</h3>
-
-    <p>
-      Við hreinsum hellur, göngustíga og útisvæði og látum allt líta snyrtilegra út.
-    </p>
-
-  </div>
-
-  <div class="service-arrow">›</div>
-
-</article>
-
-          </div>
-        </div>
-      </section>
+      <!-- ÞJÓNUSTA: nýtt útlit -->
+<style>
+.sv{padding:30px 0 10px}.sv-k{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#4f9a2f}
+.sv-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sv h1{margin:10px 0 12px;font-size:42px;line-height:1.03;letter-spacing:-1.5px;font-weight:800;color:#14211a;flex:1;min-width:0}
+.sv-logo{width:96px;height:96px;flex:none;filter:drop-shadow(0 8px 16px rgba(20,40,20,.18))}
+.sv-in{margin:0 0 22px;font-size:17px;line-height:1.55;color:#4a564d}
+.sv-new{position:absolute;top:10px;left:10px;background:#14211a;color:#fff;font-size:11px;font-weight:800;padding:4px 8px;border-radius:8px}
+.sv-cta{margin:28px 0 48px;background:#1f3d1a;border-radius:22px;padding:24px 20px;color:#fff}
+.sv-cta h2{margin:0 0 8px;font-size:24px;line-height:1.15;font-weight:800;color:#fff}.sv-cta p{margin:0 0 16px;font-size:15px;line-height:1.5;color:#d5e3cf}
+.sv-cta a{display:flex;height:52px;border-radius:999px;background:#69b548;color:#fff;font-weight:800;align-items:center;justify-content:center;text-decoration:none}
+.s2-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (min-width:901px){.sv{padding:64px 0 20px}.sv h1{font-size:60px}.sv-logo{width:130px;height:130px}.sv-in{font-size:19px}.s2-g{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.s2-c img{height:200px}.s2-c b{font-size:18px}.s2-c span{font-size:15px}.sv-cta{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:32px}.sv-cta a{flex:0 0 240px}.sv-cta p{margin:0}}
+.s2-c{display:block;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 18px rgba(20,40,20,.06);text-decoration:none;color:#14211a}
+.s2-c img{width:100%;height:130px;object-fit:cover;display:block}.s2-c div{padding:12px 14px 14px}
+.s2-c b{display:block;font-size:15px;font-weight:800;line-height:1.25}.s2-c span{display:block;font-size:13px;color:#4a564d;margin-top:4px;line-height:1.4}
+</style><section class="section-gray sv"><div class="container">
+<div class="sv-k">Þjónusta</div>
+<div class="sv-top"><h1>Það sem<br>við gerum</h1><img class="sv-logo" src="newlogo.png" alt="Merki Garðsláttur Bjarka"></div>
+<p class="sv-in">Garðsláttur og garðvinna á Akureyri. Veldu þjónustu til að sjá meira.</p><div class="s2-g"><a class="s2-c" href="#" onclick="showPage('almenn-page'); return false;"><img src="IMG_2472.jpg" alt="Almenn garðþjónusta"><div><b>Almenn garðþjónusta</b><span>Sláttur, kantar og hreinsun. Grasið tekið með.</span></div></a><a class="s2-c" href="#" onclick="showPage('smavinna-page'); return false;"><img src="IMG_2379.jpg" alt="Smá garðvinna"><div><b>Smá garðvinna</b><span>Gróðursetning, beð og annað smálegt í garðinum.</span></div></a><a class="s2-c" href="#" onclick="showPage('arstida-page'); return false;"><img src="mynd6.jpg" alt="Árstíðabundið viðhald"><div><b>Árstíðabundið viðhald</b><span>Vorsnyrting og hausthreinsun.</span></div></a><a class="s2-c" href="#" onclick="showPage('hreinsun-page'); return false;"><img src="mynd4.jpg" alt="Hreinsun og tiltekt"><div><b>Hreinsun og tiltekt</b><span>Hellur, göngustígar og útisvæði.</span></div></a></div><div class="sv-cta"><div><h2>Áskrift í allt sumar</h2><p>Þú skráir þig einu sinni og við sjáum um garðsláttinn frá maí til september.</p></div><a href="#" onclick="showPage('home-page'); setTimeout(()=>document.getElementById('tilbod').scrollIntoView({behavior:'smooth'}),100); return false;">Fá tilboð</a></div>
+</div></section>
     </div>
 
     <div id="contact-page" class="page-view">
