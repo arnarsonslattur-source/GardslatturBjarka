@@ -4988,6 +4988,48 @@ html, body{
   </div>
 </section>
 
+  <!-- Nýjast frá okkur: Facebook-póstar -->
+  <section class="section-gray fb-section" id="facebook">
+    <div class="container">
+      <span class="faq-kicker">Facebook</span>
+      <h2>Nýjast frá okkur</h2>
+      <p class="fb-sub">Myndir og fréttir beint af Facebook-síðunni okkar.</p>
+      <div class="fb-card" id="fbBox">
+        <div class="fb-loading">Hleð inn póstum…</div>
+      </div>
+      <a class="fb-link" href="https://www.facebook.com/GardslatturBjarka/" target="_blank" rel="noopener noreferrer">Sjá alla pósta á Facebook →</a>
+    </div>
+  </section>
+  <style>
+  .fb-section{ padding:56px 0 64px; }
+  .fb-section h2{ margin:14px 0 10px; font-size:clamp(32px,4vw,52px); line-height:1.02; letter-spacing:-1.5px; font-weight:800; }
+  .fb-sub{ margin:0 0 22px; font-size:17px; line-height:1.5; color:#555; }
+  .fb-card{ background:#fff; border-radius:18px; box-shadow:0 6px 18px rgba(0,0,0,0.05); padding:12px; max-width:524px; margin:0 auto; overflow:hidden; min-height:200px; display:flex; justify-content:center; align-items:center; }
+  .fb-card iframe{ border:none; overflow:hidden; display:block; border-radius:12px; }
+  .fb-loading{ color:#888; font-size:15px; }
+  .fb-link{ display:block; width:fit-content; margin:18px auto 0; color:var(--green-dark); font-weight:700; text-decoration:none; }
+  @media (min-width:900px){ .fb-section{ padding:80px 0 90px; text-align:center; } .fb-sub{ margin-left:auto; margin-right:auto; } }
+  </style>
+  <script>
+  (function(){
+    var box = document.getElementById('fbBox');
+    if(!box) return;
+    var loaded = false;
+    function loadFb(){
+      if(loaded) return; loaded = true;
+      var w = Math.max(180, Math.min(500, Math.floor(box.clientWidth - 24)));
+      var src = 'https://www.facebook.com/plugins/page.php?href=' + encodeURIComponent('https://www.facebook.com/GardslatturBjarka/') +
+        '&tabs=timeline&width=' + w + '&height=560&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false&locale=is_IS';
+      box.innerHTML = '<iframe title="Facebook-póstar Garðsláttur Bjarka" src="' + src + '" width="' + w + '" height="560" scrolling="no" allowfullscreen="true" allow="encrypted-media"></iframe>';
+    }
+    // Hleður bara þegar fólk skrollar nálægt, svo síðan haldist hröð
+    if('IntersectionObserver' in window){
+      var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting && box.clientWidth > 0){ loadFb(); io.disconnect(); } }, { rootMargin:'400px' });
+      io.observe(box);
+    } else { loadFb(); }
+  })();
+  </script>
+
 <script>
 document.querySelectorAll('#tilbod .q2-opt').forEach(function(opt){
 
