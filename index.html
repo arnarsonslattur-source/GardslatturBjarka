@@ -4721,12 +4721,27 @@ html, body{
   <main>
     <div id="home-page" class="page-view active-page">
       <section class="section-gray hero" id="home">
+        <!-- SÍMI: nýr haus (falinn í tölvu) -->
+<style>
+.hero-mob{display:none}
+@media (max-width:900px){.hero > .container,.hero > .hero-image{display:none !important}.hero{padding-top:0 !important;padding-bottom:0 !important}.hero-mob{display:block}}
+.hm6{padding:30px 20px 22px}
+.hm6-k{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#4f9a2f}
+.hm6 h1{margin:10px 0 12px;font-size:44px;line-height:1.02;letter-spacing:-1.6px;font-weight:800;color:#14211a}
+.hm6 p{margin:0 0 20px;font-size:17px;line-height:1.5;color:#4a564d}
+.hm6-b{display:flex;gap:10px}.hm6-b a{flex:1;height:52px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;text-decoration:none}
+.hm6-g{background:#69b548;color:#fff}.hm6-w{background:#fff;color:#14211a;border:1px solid #dfe5da}
+.hm6-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.hm6-top h1{flex:1;min-width:0}.hm6-logo{width:108px;height:108px;flex:none;filter:drop-shadow(0 8px 16px rgba(20,40,20,.18))}
+.hm6-ph{padding:0 20px 8px}.hm6-ph img{width:100%;height:240px;object-fit:cover;border-radius:22px;display:block}
+</style><div class="hero-mob"><div class="hm6"><div class="hm6-k">Garðsláttur Bjarka · Akureyri</div><div class="hm6-top"><h1>Garðsláttur<br>á Akureyri</h1><img class="hm6-logo" src="newlogo.png" alt="Merki Garðsláttur Bjarka"></div><p>Fyrir heimili, húsfélög og fyrirtæki. Tilboð innan 48 klst.</p>
+<div class="hm6-b"><a class="hm6-g" href="#tilbod" onclick="document.getElementById('tilbod').scrollIntoView({ behavior: 'smooth' }); return false;">Fá tilboð</a><a class="hm6-w" href="#" onclick="showPage('services-page', document.querySelectorAll('#navLinks a')[1]); return false;">Skoða þjónustu</a></div></div>
+<div class="hm6-ph"><img src="aðalmynd2.JPG" alt="Sláttuvélar og sendibíll Garðsláttur Bjarka á grasflöt við sólsetur"></div></div>
         <!-- TÖLVA: nýr haus (falinn í síma) -->
         <div class="hero-desk">
           <div class="container hero-desk-grid">
             <div class="hero-desk-text">
               <span class="hero-desk-kicker">Garðsláttur Bjarka · Akureyri</span>
-              <h1>Betra umhverfi.<br>Betri upplifun.</h1>
+              <h1>Garðsláttur<br>á Akureyri</h1>
               <p>Fagleg garðþjónusta fyrir einstaklinga, húsfélög og fyrirtæki á Akureyri. Sláttur, snyrting og hreinsun. Við sendum sérsniðið tilboð innan 48 klukkustunda.</p>
               <div class="hero-desk-actions">
                 <a class="hd-btn hd-btn-green" href="#tilbod" onclick="document.getElementById('tilbod').scrollIntoView({ behavior: 'smooth' }); return false;">Fá tilboð →</a>
